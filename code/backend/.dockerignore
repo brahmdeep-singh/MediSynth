@@ -1,0 +1,12 @@
+target/
+.env
+.env.*
+.DS_Store
+.Rhistory
+.mvn/
+mvnw
+mvnw.cmd
+docs/
+docker/
+docker-compose.yml
+*.md
